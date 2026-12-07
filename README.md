@@ -4,7 +4,7 @@ I build practical tools that connect financial expertise, business decision-maki
 
 ## Build. Show. Share.
 
-A portfolio of small, reproducible applications that turn recognisable business questions into transparent financial models and interactive dashboards. Each project explains its business rationale, calculation methodology, assumptions, limitations and verification evidence.
+A portfolio of small, reproducible applications that turn recognisable business questions into transparent financial models and interactive dashboards and 3D environments. Each project explains its business rationale, calculation methodology, assumptions, limitations and verification evidence.
 
 | Project | Business question | Demonstrated scenario |
 |---|---|---|
@@ -12,6 +12,7 @@ A portfolio of small, reproducible applications that turn recognisable business 
 | [Profit & Margin Intelligence](https://github.com/InnovateWithAlex/profit-margin-intelligence) | What if we reduce selling price to win more customers? | A 10% price cut requires 33.4% more whole-unit sales to preserve profit. |
 | [Receivables Intelligence](https://github.com/InnovateWithAlex/receivables-intelligence) | Which customer balances should we prioritise for collection? | €800,000 overdue; €760,000 eligible; €330,250 illustrative cash recovery. |
 | [Financial Classification Intelligence](https://github.com/InnovateWithAlex/financial-classification-intelligence) | How can machine learning support transaction classification while preserving accounting judgement? | First trained ML project: 12 synthetic transactions (€40,765 net), with review, correction, materiality controls and local visitor training. |
+| [Industrial Intelligence](https://github.com/InnovateWithAlex/industrial-intelligence) | How does improving one manufacturing station affect whole-line capacity and profit? | First interactive 3D and creative engineering project: 12 → 10 s assembly cycle; 393 additional saleable units and €5,078.25 illustrative operating profit per shift, with the constraint moving to packaging. |
 
 All examples use synthetic data. Results are illustrative, not claims of actual business savings or performance.
 
@@ -19,6 +20,6 @@ All examples use synthetic data. Results are illustrative, not claims of actual 
 
 Business problem → transparent financial logic → working application → independent calculation checks → human review → reproducible documentation.
 
-Python · Decimal · scikit-learn · pandas · FastAPI · TypeScript · CSS · SVG · Playwright · FFmpeg
+Python · Decimal · scikit-learn · pandas · FastAPI · TypeScript · CSS · SVG · Playwright · FFmpeg · JavaScript · Three.js · WebGL 2
 
 AI-assisted development supports implementation and documentation; deterministic financial models perform the calculations. Financial Classification Intelligence also uses a locally trained statistical classifier to suggest categories, with mandatory human approval. Its original synthetic research results are separate from visitor-trained demonstration results.
