@@ -13,6 +13,7 @@ A portfolio of small, reproducible applications that turn recognisable business 
 | [Receivables Intelligence](https://github.com/InnovateWithAlex/receivables-intelligence) | Which customer balances should we prioritise for collection? | €800,000 overdue; €760,000 eligible; €330,250 illustrative cash recovery. |
 | [Financial Classification Intelligence](https://github.com/InnovateWithAlex/financial-classification-intelligence) | How can machine learning support transaction classification while preserving accounting judgement? | First trained ML project: 12 synthetic transactions (€40,765 net), with review, correction, materiality controls and local visitor training. |
 | [Industrial Intelligence](https://github.com/InnovateWithAlex/industrial-intelligence) | How does improving one manufacturing station affect whole-line capacity and profit? | First interactive 3D and creative engineering project: 12 → 10 s assembly cycle; 393 additional saleable units and €5,078.25 illustrative operating profit per shift, with the constraint moving to packaging. |
+| [Financial Anomaly Intelligence](https://github.com/InnovateWithAlex/financial-anomaly-intelligence) | Does machine learning improve financial controls under constrained investigation capacity? | 12,000 synthetic transactions, six comparative detection methods and genuine unsupervised machine learning. Traditional controls and ML showed different strengths at equivalent review budgets. |
 
 All examples use synthetic data. Results are illustrative, not claims of actual business savings or performance.
 
